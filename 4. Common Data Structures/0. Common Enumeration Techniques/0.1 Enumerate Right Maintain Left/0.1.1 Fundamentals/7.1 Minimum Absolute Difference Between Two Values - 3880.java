@@ -1,6 +1,6 @@
 // 暴力解：
 class Solution {
-    public int minDistance(int[] nums) {
+    public int minAbsoluteDifference(int[] nums) {
         int ans = Integer.MAX_VALUE;
 
         for (int i = 0; i < nums.length; i++) {
@@ -21,7 +21,7 @@ class Solution {
 
 // 一次遍历优化
 class Solution1 {
-    public int minDistance(int[] nums) {
+    public int minAbsoluteDifference(int[] nums) {
         int ans = Integer.MAX_VALUE;
         int last1 = -1;
         int last2 = -1;
