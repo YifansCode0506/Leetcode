@@ -1,3 +1,5 @@
+import java.util.HashMap;
+
 class Solution {
     public int maxOperations(int[] nums, int k) {
         HashMap<Integer, Integer> cnt = new HashMap<>();
